@@ -26,7 +26,6 @@ Merged:
 
 Open:
 
-- [apache/arrow-rs #12835](https://github.com/apache/arrow-rs/pull/12835): read Parquet files with `dictionary_page_offset` 0
 - [apache/arrow #56240](https://github.com/apache/arrow/pull/56240): don't split ODBC connection-string values on embedded `=`
 - [databrickslabs/dqx #1774](https://github.com/databrickslabs/dqx/pull/1774): serialise BINARY columns as base64 in quarantine and sample views
 - [databricks/databricks-sdk-py #1661](https://github.com/databricks/databricks-sdk-py/pull/1661): retry transient "Failed to retrieve tenant ID" 403 errors
