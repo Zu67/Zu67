@@ -23,6 +23,7 @@ Merged:
 - [catalyst-cooperative/pudl #5833](https://github.com/catalyst-cooperative/pudl/pull/5833): validate RUS 7 utility plant change totals
 - [omrilotan/isbot #326](https://github.com/omrilotan/isbot/pull/326): recognize Google TV Streamer as a browser
 - [yorickshan/html2canvas-pro #261](https://github.com/yorickshan/html2canvas-pro/pull/261): don't draw range or color input values as text
+- [GreptimeTeam/greptimedb #11326](https://github.com/GreptimeTeam/greptimedb/pull/11326): preserve nested attributes in OTLP metrics labels
 
 Open:
 
@@ -35,7 +36,6 @@ Open:
 - [dbt-labs/spark-utils #65](https://github.com/dbt-labs/spark-utils/pull/65): Spark `deduplicate` shim that keeps NULL columns
 - [apache/beam #42317](https://github.com/apache/beam/pull/42317): reuse Bigtable client and add teardown in WriteToBigTable
 - [pypa/pip #14528](https://github.com/pypa/pip/pull/14528): raise InstallationError for malformed script entry points
-- [GreptimeTeam/greptimedb #11326](https://github.com/GreptimeTeam/greptimedb/pull/11326): preserve nested attributes in OTLP metrics labels
 - [pola-rs/polars #31551](https://github.com/pola-rs/polars/pull/31551): read Delta tables that use the v2Checkpoint reader feature
 - [databrickslabs/lakeflow-community-connectors #377](https://github.com/databrickslabs/lakeflow-community-connectors/pull/377): drain same-timestamp Shopify CDC records past max_records_per_batch
 
